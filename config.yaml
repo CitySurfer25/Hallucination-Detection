@@ -1,0 +1,112 @@
+# Configuration for RAG-based Hallucination Detection Framework
+
+# PDF Processing
+pdf:
+  input_directory: "./data/pdfs"
+  output_directory: "./data/processed"
+
+# Chunking Strategy
+chunking:
+  method: "semantic"  # semantic, fixed, sentence
+  chunk_size: 512
+  overlap: 128
+  min_chunk_size: 100
+
+# Embedding Configuration
+embedding:
+  model_name: "sentence-transformers/all-MiniLM-L6-v2"
+  batch_size: 32
+  device: "cpu"  # or "cuda" for GPU
+
+# Vector Database
+vector_db:
+  type: "chromadb"  # chromadb or faiss
+  persist_directory: "./data/vector_db"
+  collection_name: "research_papers"
+  distance_metric: "cosine"
+
+# Retrieval Configuration
+retrieval:
+  top_k: 5
+  score_threshold: 0.5
+  rerank: false
+
+# LLM Configuration
+llm:
+  providers:
+    - name: "openai"
+      model: "gpt-3.5-turbo"
+      temperature: 0.7
+      max_tokens: 500
+    - name: "openai"
+      model: "gpt-4"
+      temperature: 0.7
+      max_tokens: 500
+  api_keys_env:
+    openai: "OPENAI_API_KEY"
+    anthropic: "ANTHROPIC_API_KEY"
+
+# RAG Pipeline
+rag:
+  prompt_template: |
+    Based on the following context from research papers, answer the question.
+    Only use information from the provided context. If the answer cannot be found in the context, say so.
+    
+    Context:
+    {context}
+    
+    Question: {query}
+    
+    Answer:
+
+# Baseline Evaluation Metrics
+evaluation:
+  baseline_metrics:
+    - "semantic_similarity"
+    - "tfidf_similarity"
+    - "ner_verification"
+    - "sentiment_analysis"
+  
+  # Ground truth (if available)
+  ground_truth_path: "./data/ground_truth.json"
+
+# NLI-based Hallucination Detection (NOVELTY)
+nli:
+  enabled: true
+  model_name: "microsoft/deberta-v3-base"  # or "roberta-large-mnli"
+  
+  # Sentence-level NLI
+  sentence_level:
+    enabled: true
+    threshold_entailment: 0.7
+    threshold_contradiction: 0.5
+  
+  # Entity-level NLI
+  entity_level:
+    enabled: true
+    ner_model: "en_core_web_sm"  # spacy model
+    entity_types:
+      - "PERSON"
+      - "ORG"
+      - "DATE"
+      - "GPE"
+      - "CARDINAL"
+      - "MONEY"
+      - "PERCENT"
+  
+  # Hallucination localization
+  localization:
+    enabled: true
+    explanation_detail: "high"  # low, medium, high
+
+# Logging and Output
+logging:
+  level: "INFO"
+  output_directory: "./logs"
+  save_intermediate: true
+
+# Output
+output:
+  results_directory: "./results"
+  save_format: "json"  # json, csv, both
+  include_visualizations: true
