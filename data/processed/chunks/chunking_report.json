@@ -1,0 +1,87 @@
+{
+  "timestamp": "2026-01-13T19:22:43.521865",
+  "configuration": {
+    "chunk_size": 1000,
+    "overlap": 200
+  },
+  "statistics": {
+    "total_files_processed": 9,
+    "total_chunks_created": 815,
+    "successful": 9,
+    "failed": 0,
+    "errors": []
+  },
+  "chunk_statistics": {
+    "total_chunks": 815,
+    "chunks_per_file": {
+      "s40842-019-0080-0_text.txt": 33,
+      "s11886-020-01349-3_text.txt": 81,
+      "jegh.k.191028.001_text.txt": 29,
+      "libby-theroux-2005-pathophysiology-of-coronary-artery-disease_text.txt": 70,
+      "Hormone treatment of depression_text.txt": 86,
+      "s10741-025-10551-w_text.txt": 119,
+      "Contemporary Use of Coronary Physiology in Cardiology_copy_text.txt": 99,
+      "20240724-319105-t6cwgo_copy_text.txt": 102,
+      "2153-8174-25-3-093_text.txt": 196
+    },
+    "avg_chunks_per_file": 90.6,
+    "total_characters": 741553,
+    "total_words": 97270
+  },
+  "results": [
+    {
+      "filename": "s40842-019-0080-0_text.txt",
+      "success": true,
+      "num_chunks": 33,
+      "error": null
+    },
+    {
+      "filename": "s11886-020-01349-3_text.txt",
+      "success": true,
+      "num_chunks": 81,
+      "error": null
+    },
+    {
+      "filename": "jegh.k.191028.001_text.txt",
+      "success": true,
+      "num_chunks": 29,
+      "error": null
+    },
+    {
+      "filename": "libby-theroux-2005-pathophysiology-of-coronary-artery-disease_text.txt",
+      "success": true,
+      "num_chunks": 70,
+      "error": null
+    },
+    {
+      "filename": "Hormone treatment of depression_text.txt",
+      "success": true,
+      "num_chunks": 86,
+      "error": null
+    },
+    {
+      "filename": "s10741-025-10551-w_text.txt",
+      "success": true,
+      "num_chunks": 119,
+      "error": null
+    },
+    {
+      "filename": "Contemporary Use of Coronary Physiology in Cardiology_copy_text.txt",
+      "success": true,
+      "num_chunks": 99,
+      "error": null
+    },
+    {
+      "filename": "20240724-319105-t6cwgo_copy_text.txt",
+      "success": true,
+      "num_chunks": 102,
+      "error": null
+    },
+    {
+      "filename": "2153-8174-25-3-093_text.txt",
+      "success": true,
+      "num_chunks": 196,
+      "error": null
+    }
+  ]
+}
