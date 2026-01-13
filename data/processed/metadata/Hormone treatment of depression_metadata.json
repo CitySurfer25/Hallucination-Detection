@@ -1,0 +1,14 @@
+{
+  "filename": "Hormone treatment of depression.pdf",
+  "file_path": "data/pdfs/Hormone treatment of depression.pdf",
+  "file_size_mb": 1.26,
+  "processed_date": "2026-01-13T12:39:46.233741",
+  "num_pages": 13,
+  "num_characters": 60312,
+  "num_words": 8568,
+  "extraction_method": "PyPDF2",
+  "pdf_info": {},
+  "error": "seek of closed file",
+  "num_lines": 0,
+  "avg_word_length": 6.04
+}

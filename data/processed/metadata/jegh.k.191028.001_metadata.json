@@ -1,0 +1,14 @@
+{
+  "filename": "jegh.k.191028.001.pdf",
+  "file_path": "data/pdfs/jegh.k.191028.001.pdf",
+  "file_size_mb": 0.51,
+  "processed_date": "2026-01-13T12:39:46.687347",
+  "num_pages": 5,
+  "num_characters": 19967,
+  "num_words": 3130,
+  "extraction_method": "PyPDF2",
+  "pdf_info": {},
+  "error": "seek of closed file",
+  "num_lines": 0,
+  "avg_word_length": 5.38
+}

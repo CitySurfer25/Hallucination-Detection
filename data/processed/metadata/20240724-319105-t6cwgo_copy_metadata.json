@@ -1,0 +1,14 @@
+{
+  "filename": "20240724-319105-t6cwgo_copy.pdf",
+  "file_path": "data/pdfs/20240724-319105-t6cwgo_copy.pdf",
+  "file_size_mb": 0.21,
+  "processed_date": "2026-01-13T12:39:45.314461",
+  "num_pages": 13,
+  "num_characters": 74221,
+  "num_words": 10026,
+  "extraction_method": "PyPDF2",
+  "pdf_info": {},
+  "error": "seek of closed file",
+  "num_lines": 0,
+  "avg_word_length": 6.4
+}

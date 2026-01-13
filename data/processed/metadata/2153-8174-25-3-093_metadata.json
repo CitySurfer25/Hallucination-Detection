@@ -1,0 +1,15 @@
+{
+  "filename": "2153-8174-25-3-093.pdf",
+  "file_path": "data/pdfs/2153-8174-25-3-093.pdf",
+  "file_size_mb": 0.83,
+  "processed_date": "2026-01-13T12:39:46.590500",
+  "num_pages": 24,
+  "num_characters": 132294,
+  "num_words": 11402,
+  "extraction_method": "PyPDF2",
+  "pdf_info": {
+    "creator": "LaTeX with hyperref"
+  },
+  "num_lines": 0,
+  "avg_word_length": 10.6
+}

@@ -1,0 +1,14 @@
+{
+  "filename": "s40842-019-0080-0.pdf",
+  "file_path": "data/pdfs/s40842-019-0080-0.pdf",
+  "file_size_mb": 1.63,
+  "processed_date": "2026-01-13T12:39:44.495868",
+  "num_pages": 5,
+  "num_characters": 22247,
+  "num_words": 3377,
+  "extraction_method": "PyPDF2",
+  "pdf_info": {},
+  "error": "seek of closed file",
+  "num_lines": 0,
+  "avg_word_length": 5.59
+}

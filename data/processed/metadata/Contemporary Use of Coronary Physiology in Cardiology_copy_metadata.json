@@ -1,0 +1,14 @@
+{
+  "filename": "Contemporary Use of Coronary Physiology in Cardiology_copy.pdf",
+  "file_path": "data/pdfs/Contemporary Use of Coronary Physiology in Cardiology_copy.pdf",
+  "file_size_mb": 0.77,
+  "processed_date": "2026-01-13T12:39:45.502964",
+  "num_pages": 28,
+  "num_characters": 77044,
+  "num_words": 10918,
+  "extraction_method": "PyPDF2",
+  "pdf_info": {},
+  "error": "seek of closed file",
+  "num_lines": 0,
+  "avg_word_length": 6.05
+}

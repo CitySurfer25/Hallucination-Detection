@@ -1,0 +1,309 @@
+{
+  "timestamp": "2026-01-13T12:39:46.695002",
+  "statistics": {
+    "total_processed": 9,
+    "successful": 9,
+    "failed": 0,
+    "errors": []
+  },
+  "results": [
+    {
+      "filename": "s40842-019-0080-0.pdf",
+      "success": true,
+      "error": null,
+      "metadata": {
+        "filename": "s40842-019-0080-0.pdf",
+        "file_path": "data/pdfs/s40842-019-0080-0.pdf",
+        "file_size_mb": 1.63,
+        "processed_date": "2026-01-13T12:39:44.495868",
+        "num_pages": 5,
+        "num_characters": 22247,
+        "num_words": 3377,
+        "extraction_method": "PyPDF2",
+        "pdf_info": {},
+        "error": "seek of closed file",
+        "num_lines": 0,
+        "avg_word_length": 5.59
+      },
+      "validation": {
+        "is_valid": true,
+        "warnings": [],
+        "stats": {
+          "num_characters": 22247,
+          "num_words": 3377,
+          "num_lines": 0,
+          "avg_word_length": 5.59
+        }
+      },
+      "output_files": {
+        "text": "data/processed/text/s40842-019-0080-0_text.txt",
+        "metadata": "data/processed/metadata/s40842-019-0080-0_metadata.json"
+      }
+    },
+    {
+      "filename": "20240724-319105-t6cwgo_copy.pdf",
+      "success": true,
+      "error": null,
+      "metadata": {
+        "filename": "20240724-319105-t6cwgo_copy.pdf",
+        "file_path": "data/pdfs/20240724-319105-t6cwgo_copy.pdf",
+        "file_size_mb": 0.21,
+        "processed_date": "2026-01-13T12:39:45.314461",
+        "num_pages": 13,
+        "num_characters": 74221,
+        "num_words": 10026,
+        "extraction_method": "PyPDF2",
+        "pdf_info": {},
+        "error": "seek of closed file",
+        "num_lines": 0,
+        "avg_word_length": 6.4
+      },
+      "validation": {
+        "is_valid": true,
+        "warnings": [],
+        "stats": {
+          "num_characters": 74221,
+          "num_words": 10026,
+          "num_lines": 0,
+          "avg_word_length": 6.4
+        }
+      },
+      "output_files": {
+        "text": "data/processed/text/20240724-319105-t6cwgo_copy_text.txt",
+        "metadata": "data/processed/metadata/20240724-319105-t6cwgo_copy_metadata.json"
+      }
+    },
+    {
+      "filename": "Contemporary Use of Coronary Physiology in Cardiology_copy.pdf",
+      "success": true,
+      "error": null,
+      "metadata": {
+        "filename": "Contemporary Use of Coronary Physiology in Cardiology_copy.pdf",
+        "file_path": "data/pdfs/Contemporary Use of Coronary Physiology in Cardiology_copy.pdf",
+        "file_size_mb": 0.77,
+        "processed_date": "2026-01-13T12:39:45.502964",
+        "num_pages": 28,
+        "num_characters": 77044,
+        "num_words": 10918,
+        "extraction_method": "PyPDF2",
+        "pdf_info": {},
+        "error": "seek of closed file",
+        "num_lines": 0,
+        "avg_word_length": 6.05
+      },
+      "validation": {
+        "is_valid": true,
+        "warnings": [],
+        "stats": {
+          "num_characters": 77044,
+          "num_words": 10918,
+          "num_lines": 0,
+          "avg_word_length": 6.05
+        }
+      },
+      "output_files": {
+        "text": "data/processed/text/Contemporary Use of Coronary Physiology in Cardiology_copy_text.txt",
+        "metadata": "data/processed/metadata/Contemporary Use of Coronary Physiology in Cardiology_copy_metadata.json"
+      }
+    },
+    {
+      "filename": "s10741-025-10551-w.pdf",
+      "success": true,
+      "error": null,
+      "metadata": {
+        "filename": "s10741-025-10551-w.pdf",
+        "file_path": "data/pdfs/s10741-025-10551-w.pdf",
+        "file_size_mb": 1.64,
+        "processed_date": "2026-01-13T12:39:45.747391",
+        "num_pages": 18,
+        "num_characters": 86924,
+        "num_words": 13073,
+        "extraction_method": "PyPDF2",
+        "pdf_info": {},
+        "error": "seek of closed file",
+        "num_lines": 0,
+        "avg_word_length": 5.65
+      },
+      "validation": {
+        "is_valid": true,
+        "warnings": [],
+        "stats": {
+          "num_characters": 86924,
+          "num_words": 13073,
+          "num_lines": 0,
+          "avg_word_length": 5.65
+        }
+      },
+      "output_files": {
+        "text": "data/processed/text/s10741-025-10551-w_text.txt",
+        "metadata": "data/processed/metadata/s10741-025-10551-w_metadata.json"
+      }
+    },
+    {
+      "filename": "libby-theroux-2005-pathophysiology-of-coronary-artery-disease.pdf",
+      "success": true,
+      "error": null,
+      "metadata": {
+        "filename": "libby-theroux-2005-pathophysiology-of-coronary-artery-disease.pdf",
+        "file_path": "data/pdfs/libby-theroux-2005-pathophysiology-of-coronary-artery-disease.pdf",
+        "file_size_mb": 0.63,
+        "processed_date": "2026-01-13T12:39:45.829721",
+        "num_pages": 8,
+        "num_characters": 48934,
+        "num_words": 6517,
+        "extraction_method": "PyPDF2",
+        "pdf_info": {},
+        "error": "seek of closed file",
+        "num_lines": 0,
+        "avg_word_length": 6.51
+      },
+      "validation": {
+        "is_valid": true,
+        "warnings": [],
+        "stats": {
+          "num_characters": 48934,
+          "num_words": 6517,
+          "num_lines": 0,
+          "avg_word_length": 6.51
+        }
+      },
+      "output_files": {
+        "text": "data/processed/text/libby-theroux-2005-pathophysiology-of-coronary-artery-disease_text.txt",
+        "metadata": "data/processed/metadata/libby-theroux-2005-pathophysiology-of-coronary-artery-disease_metadata.json"
+      }
+    },
+    {
+      "filename": "s11886-020-01349-3.pdf",
+      "success": true,
+      "error": null,
+      "metadata": {
+        "filename": "s11886-020-01349-3.pdf",
+        "file_path": "data/pdfs/s11886-020-01349-3.pdf",
+        "file_size_mb": 0.54,
+        "processed_date": "2026-01-13T12:39:46.112275",
+        "num_pages": 12,
+        "num_characters": 58517,
+        "num_words": 8807,
+        "extraction_method": "PyPDF2",
+        "pdf_info": {},
+        "error": "seek of closed file",
+        "num_lines": 0,
+        "avg_word_length": 5.64
+      },
+      "validation": {
+        "is_valid": true,
+        "warnings": [],
+        "stats": {
+          "num_characters": 58517,
+          "num_words": 8807,
+          "num_lines": 0,
+          "avg_word_length": 5.64
+        }
+      },
+      "output_files": {
+        "text": "data/processed/text/s11886-020-01349-3_text.txt",
+        "metadata": "data/processed/metadata/s11886-020-01349-3_metadata.json"
+      }
+    },
+    {
+      "filename": "Hormone treatment of depression.pdf",
+      "success": true,
+      "error": null,
+      "metadata": {
+        "filename": "Hormone treatment of depression.pdf",
+        "file_path": "data/pdfs/Hormone treatment of depression.pdf",
+        "file_size_mb": 1.26,
+        "processed_date": "2026-01-13T12:39:46.233741",
+        "num_pages": 13,
+        "num_characters": 60312,
+        "num_words": 8568,
+        "extraction_method": "PyPDF2",
+        "pdf_info": {},
+        "error": "seek of closed file",
+        "num_lines": 0,
+        "avg_word_length": 6.04
+      },
+      "validation": {
+        "is_valid": true,
+        "warnings": [],
+        "stats": {
+          "num_characters": 60312,
+          "num_words": 8568,
+          "num_lines": 0,
+          "avg_word_length": 6.04
+        }
+      },
+      "output_files": {
+        "text": "data/processed/text/Hormone treatment of depression_text.txt",
+        "metadata": "data/processed/metadata/Hormone treatment of depression_metadata.json"
+      }
+    },
+    {
+      "filename": "2153-8174-25-3-093.pdf",
+      "success": true,
+      "error": null,
+      "metadata": {
+        "filename": "2153-8174-25-3-093.pdf",
+        "file_path": "data/pdfs/2153-8174-25-3-093.pdf",
+        "file_size_mb": 0.83,
+        "processed_date": "2026-01-13T12:39:46.590500",
+        "num_pages": 24,
+        "num_characters": 132294,
+        "num_words": 11402,
+        "extraction_method": "PyPDF2",
+        "pdf_info": {
+          "creator": "LaTeX with hyperref"
+        },
+        "num_lines": 0,
+        "avg_word_length": 10.6
+      },
+      "validation": {
+        "is_valid": true,
+        "warnings": [],
+        "stats": {
+          "num_characters": 132294,
+          "num_words": 11402,
+          "num_lines": 0,
+          "avg_word_length": 10.6
+        }
+      },
+      "output_files": {
+        "text": "data/processed/text/2153-8174-25-3-093_text.txt",
+        "metadata": "data/processed/metadata/2153-8174-25-3-093_metadata.json"
+      }
+    },
+    {
+      "filename": "jegh.k.191028.001.pdf",
+      "success": true,
+      "error": null,
+      "metadata": {
+        "filename": "jegh.k.191028.001.pdf",
+        "file_path": "data/pdfs/jegh.k.191028.001.pdf",
+        "file_size_mb": 0.51,
+        "processed_date": "2026-01-13T12:39:46.687347",
+        "num_pages": 5,
+        "num_characters": 19967,
+        "num_words": 3130,
+        "extraction_method": "PyPDF2",
+        "pdf_info": {},
+        "error": "seek of closed file",
+        "num_lines": 0,
+        "avg_word_length": 5.38
+      },
+      "validation": {
+        "is_valid": true,
+        "warnings": [],
+        "stats": {
+          "num_characters": 19967,
+          "num_words": 3130,
+          "num_lines": 0,
+          "avg_word_length": 5.38
+        }
+      },
+      "output_files": {
+        "text": "data/processed/text/jegh.k.191028.001_text.txt",
+        "metadata": "data/processed/metadata/jegh.k.191028.001_metadata.json"
+      }
+    }
+  ]
+}
